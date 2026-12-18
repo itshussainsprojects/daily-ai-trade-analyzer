@@ -1,0 +1,8 @@
+.venv/
+upstream-backtesting/
+__pycache__/
+.pytest_cache/
+output/
+*.csv
+.env
+.env.*
